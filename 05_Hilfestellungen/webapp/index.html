@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MSCA PF Wegweiser – Uni Graz</title>
+<style>
+  :root{--blue:#0a3d62;--accent:#e67e22;--bg:#f5f7fa;--ok:#27ae60;--card:#fff;--border:#dde4ec}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:#2c3e50;line-height:1.6}
+  header{background:linear-gradient(135deg,var(--blue),#1e5799);color:#fff;padding:2.2rem 1.5rem;text-align:center}
+  header h1{font-size:1.7rem;margin-bottom:.3rem}
+  header p{opacity:.85;max-width:640px;margin:0 auto}
+  nav{display:flex;justify-content:center;gap:.5rem;padding:1rem;flex-wrap:wrap;background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+  nav button{border:1px solid var(--border);background:#fff;padding:.5rem 1.1rem;border-radius:999px;cursor:pointer;font-size:.95rem}
+  nav button.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+  main{max-width:860px;margin:0 auto;padding:1.5rem}
+  section{display:none}
+  section.visible{display:block}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.4rem;margin-bottom:1rem}
+  .card h2{color:var(--blue);font-size:1.15rem;margin-bottom:.6rem}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:.72rem;padding:.15rem .6rem;border-radius:999px;margin-left:.4rem;vertical-align:middle}
+  /* Timeline */
+  .timeline{position:relative;padding-left:2rem}
+  .timeline::before{content:'';position:absolute;left:.55rem;top:0;bottom:0;width:3px;background:var(--border)}
+  .tstep{position:relative;margin-bottom:1.2rem;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1rem 1.2rem}
+  .tstep::before{content:'';position:absolute;left:-1.75rem;top:1.2rem;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent)}
+  .tstep h3{font-size:1.02rem;color:var(--blue)}
+  .tstep .when{font-size:.8rem;color:#888;text-transform:uppercase;letter-spacing:.04em}
+  /* Checkliste */
+  .check{display:flex;align-items:flex-start;gap:.7rem;padding:.55rem .2rem;border-bottom:1px solid #eef2f6;cursor:pointer}
+  .check:last-child{border-bottom:none}
+  .check input{margin-top:.35rem;width:18px;height:18px;accent-color:var(--ok);flex-shrink:0;cursor:pointer}
+  .check label{cursor:pointer;flex:1}
+  .check input:checked+label{color:#95a5a6;text-decoration:line-through}
+  #progress{height:10px;background:#e6ebf1;border-radius:999px;overflow:hidden;margin:.6rem 0 1rem}
+  #progressBar{height:100%;width:0;background:linear-gradient(90deg,var(--ok),#2ecc71);transition:width .3s}
+  /* FAQ */
+  details{background:var(--card);border:1px solid var(--border);border-radius:10px;margin-bottom:.7rem;padding:.9rem 1.2rem}
+  summary{cursor:pointer;font-weight:600;color:var(--blue)}
+  details[open] summary{margin-bottom:.5rem}
+  .money{font-variant-numeric:tabular-nums}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid #eef2f6}
+  th{color:var(--blue)}
+  footer{text-align:center;color:#7f8c8d;font-size:.85rem;padding:1.5rem}
+  a{color:#1e5799}
+</style>
+</head>
+<body>
+<header>
+  <h1>🧭 MSCA Postdoctoral Fellowship – Wegweiser Uni Graz</h1>
+  <p>Für externe Post-Docs, die mit der <strong>Universität Graz als Gastinstitution (GI)</strong> einen Antrag stellen.
+  Interaktiver Einstieg: Timeline, Checkliste, Finanzen &amp; FAQ.</p>
+</header>
+
+<nav>
+  <button class="active" data-tab="timeline">Zeitleiste</button>
+  <button data-tab="check">Antrags-Checkliste</button>
+  <button data-tab="finanzen">Finanzen &amp; Support</button>
+  <button data-tab="faq">FAQ</button>
+  <button data-tab="quellen">Dokumente</button>
+</nav>
+
+<main>
+
+<section id="timeline" class="visible">
+  <div class="card">
+    <h2>Typischer Ablauf (Call 2026) <span class="badge">Richtwerte – Fristen im EU-Portal prüfen!</span></h2>
+  </div>
+  <div class="timeline">
+    <div class="tstep"><div class="when">~12 Monate vor Frist</div><h3>1. GI kontaktieren</h3>
+      Schreiben Sie frühzeitig an <a href="mailto:forschung@uni-graz.at">forschung@uni-graz.at</a> und an Ihren künftigen Supervisor. Klären Sie: Betreuungszusage, Laborplatz, Forschungsinfrastruktur.</div>
+    <div class="tstep"><div class="when">~9 Monate vor Frist</div><h3>2. Workshop &amp; Anmeldungen</h3>
+      Der 2-tägige MSCA-Workshop der Uni Graz (z.&nbsp;B. 16.–17. Juni 2026) bietet Fachinput der NCPs und FFG – Teilnehmende, die mit Graz einreichen, erhalten bis zu 600&nbsp;€ Reisekosten-Erstattung.</div>
+    <div class="tstep"><div class="when">~6 Monate vor Frist</div><h3>3. Antrag schreiben (Part B)</h3>
+      Part-B-Template (≤ 10 Seiten) strukturieren: Excellence – Impact – Implementation. FFG-Tipps zur Sektion 3 „Implementation" im Ordner 02 beachten.</div>
+    <div class="tstep"><div class="when">~2 Monate vor Frist</div><h3>4. Querschnittsthemen einarbeiten</h3>
+      Ethics Self-Assessment, Gender-Dimension (Forschungsinhalt!), Green Charter, Datenmanagement. Deren Qualität wirkt direkt auf die Bewertung.</div>
+    <div class="tstep"><div class="when">~1 Monat vor Frist</div><h3>5. Part A im Portal anlegen</h3>
+      A-Formular im EU Funding &amp; Tenders Portal: Schritt-für-Schritt-Anleitung im Ordner 02/Antrag-Formular-A.</div>
+    <div class="tstep"><div class="when">Frist (meist September)</div><h3>6. Einreichung</h3>
+      Uni Graz als GI reichert ein; der Antrag läuft über die Institution, nicht über Sie persönlich. RMA-final check vorab einplanen.</div>
+    <div class="tstep"><div class="when">+3 Monate</div><h3>7. Ergebnis &amp; Evaluation</h3>
+      Evaluation Reports anfordern, ggf. Resubmission planen – Alternativen siehe Ordner 04.</div>
+    <div class="tstep"><div class="when">+6–9 Monate</div><h3>8. Start in Graz</h3>
+      Grant Agreement, Visum/Anmeldung, DMP-Anlage. Willkommenssupport: Family &amp; Health-Angebote, Universitätsbibliothek, RCC.</div>
+  </div>
+</section>
+
+<section id="check">
+  <div class="card">
+    <h2>Antrags-Checkliste <span class="badge">Fortschritt wird gespeichert</span></h2>
+    <div id="progress"><div id="progressBar"></div></div>
+    <div id="progressText" style="font-size:.9rem;color:#666">0 von 12 erledigt</div>
+  </div>
+  <div class="card" id="checklist"></div>
+</section>
+
+<section id="finanzen">
+  <div class="card">
+    <h2>Finanzielle Eckdaten MSCA PF (Call 2026 – Austria, Richtwerte)</h2>
+    <table>
+      <tr><th>Position</th><th>Indikativ</th><th>Hinweis</th></tr>
+      <tr><td>Monatliche Grundrate (€)</td><td class="money">6.350</td><td>vor Länderkorrektur (Österreich ≈ 109,4 % ≈ 6.950 €)</td></tr>
+      <tr><td>Mobilitätszulage (€)</td><td class="money">710</td><td>flat, keine Länderkorrektur</td></tr>
+      <tr><td>Familiengeld (€)</td><td class="money">660</td><td>wenn anspruchsberechtigt, keine Länderkorrektur</td></tr>
+      <tr><td>Research-/Training-/Netzwerkkosten (€)</td><td class="money">1.000</td><td>verwaltet durch die GI</td></tr>
+    </table>
+    <p style="margin-top:.8rem;font-size:.85rem;color:#7f8c8d">Indikative Werte des Work Programmes 2026–2027; Netto hängt von Steuer/Sozialversicherung ab. Verbindlich sind ausschließlich die Call-Dokumente und Annex 2 des Grant Agreements.</p>
+  </div>
+  <div class="card">
+    <h2>Was die Uni Graz bietet</h2>
+    <ul style="padding-left:1.2rem">
+      <li><strong>Workshop (2 Tage)</strong> mit NCPs/FFG + <strong>600&nbsp;€ Reisekosten-Erstattung</strong> für Einreichende mit Graz als GI</li>
+      <li><strong>RMA-Betreuung</strong> bei Antrag, Budget, Einreichung und Grant Agreement</li>
+      <li><strong>Research Careers Campus (RCC)</strong> – Karriere-Workshops</li>
+      <li><strong>Universitätsbibliothek</strong> – DMP-Support und Tooling</li>
+      <li><strong>Family &amp; Health</strong> – psychosoziale Beratung, familienservices</li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="card"><h2>Häufige Fragen</h2></div>
+  <details open><summary>Was bedeutet „GI"?</summary>
+  GI = Gastinstitution (Host Institution). Sie beantragen den Fellowship <em>mit</em> einer Einrichtung, die Sie unterstützt – hier die Universität Graz. Formal reicht die GI den Antrag ein; Sie sind die antragstellende Forscherin / der antragstellende Forscher.</details>
+  <details><summary>Kann ich als externe*r Post-Doc einen Antrag mit Graz stellen?</summary>
+  Ja. Voraussetzung ist die Mobilitätsregel (kein Aufenthalt/Studium/Tätigkeit in Österreich in den letzten 36 Monaten vor der Call-Frist, Ausnahmen für Rückkehr-/Reintegration) und die Promotion bis zum Fristtermin (max. 8 Jahre Forschungserfahrung nach dem Abschluss).</details>
+  <details><summary>Wie lang ist der Antrag?</summary>
+  Part B max. 10 Seiten. Das A-Formular (Part A) wird im Portal online ausgefüllt. Budget-Tabelle gehört zum Formularsatz.</details>
+  <details><summary>Wie wichtig sind Gender-Dimension und Green Charter?</summary>
+  Die Gender-Dimension betrifft den <strong>Forschungsinhalt</strong> (sex/gender Variablen in der Fragestellung) – nicht die Teambalance. Der Green Charter ist Leitlinie für nachhaltige Projektgestaltung. Beides fließt in Excellence/Impact ein. Siehe Ordner 03.</details>
+  <details><summary>Muss ich ein DMP vorlegen?</summary>
+  Zum Projektstart als Deliverable; im Antrag reicht die Beschreibung der Datenmanagement-Ansätze. Uni-Graz-Unterstützung: Universitätsbibliothek (siehe Ordner 01).</details>
+  <details><summary>Wer kann helfen, wenn ich schon mitten im Antrag bin?</summary>
+  RMA (<a href="mailto:forschung@uni-graz.at">forschung@uni-graz.at</a>) und die FFG als nationale Kontaktstelle. Workshops: siehe Ordner 01.</details>
+</section>
+
+<section id="quellen">
+  <div class="card"><h2>Alle Dokumente im Repo</h2>
+  <p style="font-size:.9rem;margin-bottom:.8rem">Detailbeschreibungen stehen im <a href="../../README.md">README.md</a>. Hier die wichtigsten Direktlinks:</p>
+  <table>
+    <tr><th>Thema</th><th>Datei</th></tr>
+    <tr><td>Startpunkt</td><td><a href="../01_Uni-Graz-spezifisch/MSCA%20at%20UniGraz_2026%20V3.pdf">MSCA at UniGraz 2026 (RMA-Workshop)</a></td></tr>
+    <tr><td>Call-Handbuch</td><td><a href="../02_Antragstellung/Leitfaeden-EU/radiance_handbook_postdoctoral_fellowships_2026.pdf">RADIANCE Handbook 2026</a></td></tr>
+    <tr><td>Guide for Applicants</td><td><a href="../02_Antragstellung/Leitfaeden-EU/Guide%20for%20applicants.pdf">EU Guide for Applicants 2026</a></td></tr>
+    <tr><td>Part B Template</td><td><a href="../02_Antragstellung/Templates/Tpl_Application%20Form%20(Part%20B)%20(HE%20MSCA%20PF).docx">Word-Template (Part B)</a></td></tr>
+    <tr><td>Part A Anleitung</td><td><a href="../02_Antragstellung/Antrag-Formular-A/How%20to%20complete%20the%20A-Form%20MSCA%20fellowship%202022.pdf">A-Formular Schritt für Schritt</a></td></tr>
+    <tr><td>Implementation-Tipps</td><td><a href="../02_Antragstellung/PFGuide_Implementation_FFG.pdf">FFG-Tipps Sektion 3</a></td></tr>
+    <tr><td>Evaluatoren-Sicht</td><td><a href="../02_Antragstellung/MSCA_PF_CoachingWorkshop_UniGraz_SlidesFFG_2026.pdf">FFG Coaching Workshop 2026</a></td></tr>
+    <tr><td>Ethik</td><td><a href="../03_Themenschwerpunkte/Ethik/how-to-complete-your-ethics-self-assessment_en.pdf">Ethics Self-Assessment Anleitung</a></td></tr>
+    <tr><td>Gender</td><td><a href="../03_Themenschwerpunkte/Gender/MSCA_Gender_Dimensions_One_Pager.pdf">Gender One-Pager</a></td></tr>
+    <tr><td>Nachhaltigkeit</td><td><a href="../03_Themenschwerpunkte/Green-Charter/Green%20Charter%20MSCA%202025.pdf">Green Charter 2025</a></td></tr>
+    <tr><td>Datenmanagement</td><td><a href="../03_Themenschwerpunkte/Datenmanagement/data-management-plan_he_en.docx">DMP-Template</a></td></tr>
+    <tr><td>Alternative Förderungen</td><td><a href="../04_Weitere-Foerderungen/Alternative%20Funding.pdf">Alternative Funding (Uni Graz)</a></td></tr>
+  </table></div>
+</section>
+
+</main>
+
+<footer>Diese App ist eine orientierende Hilfestellung – verbindlich sind die offiziellen Call-Dokumente. Kontakt RMA Uni Graz: forschung@uni-graz.at</footer>
+
+<script>
+const items=[
+ "Gastinstitution Uni Graz kontaktiert (forschung@uni-graz.at)",
+ "Supervisor-Zusage und Forschungsumfeld geklärt",
+ "Mobilitätsregel & Promotion-Voraussetzungen geprüft",
+ "MSCA-Workshop der Uni Graz besucht bzw. Material durchgearbeitet",
+ "Part-B-Template heruntergeladen und Gliederung erstellt",
+ "Excellence-Abschnitt: Fragestellung & Methoden entworfen",
+ "Impact-Abschnitt: Karriereentwicklung & Verwertung formuliert",
+ "Implementation-Abschnitt: Arbeitsplan, Meilensteine, Risiken (FFG-Tipps!)",
+ "Ethics Self-Assessment ausgefüllt",
+ "Gender-Dimension im Forschungsinhalt adressiert",
+ "Datenmanagement-Ansatz beschrieben",
+ "Part A im EU-Portal angelegt und mit RMA abgestimmt"
+];
+const KEY='mscapf-unigraz-checklist';
+let done=JSON.parse(localStorage.getItem(KEY)||'[]');
+const cl=document.getElementById('checklist');
+cl.innerHTML=items.map((t,i)=>`<div class="check"><input type="checkbox" id="c${i}" ${done.includes(i)?'checked':''}><label for="c${i}">${t}</label></div>`).join('');
+function update(){
+  done=[...cl.querySelectorAll('input:checked')].map(c=>+c.id.slice(1));
+  localStorage.setItem(KEY,JSON.stringify(done));
+  const p=Math.round(done.length/items.length*100);
+  document.getElementById('progressBar').style.width=p+'%';
+  document.getElementById('progressText').textContent=done.length+' von '+items.length+' erledigt ('+p+'%)';
+}
+cl.addEventListener('change',update);update();
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));
+  document.querySelectorAll('section').forEach(s=>s.classList.remove('visible'));
+  b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('visible');
+});
+</script>
+</body>
+</html>
